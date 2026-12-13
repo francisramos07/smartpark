@@ -1,0 +1,26 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8090/api/lots",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "location": "Tuguegarao Airport, Lot 2",
+      "capacity": 20
+    }
+  },
+  "response": {
+    "status": 201,
+    "body": {
+      "success": true,
+      "message": "Parking Lot Saved!",
+      "data": {
+        "lotId": "5e17b611-4b61-47a8-a83c-654e27c69bc0",
+        "location": "Tuguegarao Airport, Lot 2",
+        "capacity": 20,
+        "occupied": 0
+      }
+    }
+  }
+}

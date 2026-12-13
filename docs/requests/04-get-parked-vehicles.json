@@ -1,0 +1,27 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "http://localhost:8090/api/lots/14659275-6fb9-43cd-a235-fc83034bb3d5/vehicles"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Parked Vehicles retrieved",
+      "data": [
+        {
+          "occupancyId": "ed2bf984-b964-4827-80e6-c4b76573c926",
+          "lotId": "14659275-6fb9-43cd-a235-fc83034bb3d5",
+          "plateNo": "ABC-1234",
+          "entryTime": "2026-12-12T08:15:00+08:00"
+        },
+        {
+          "occupancyId": "0dcb4ee9-9ff1-47b9-ad14-2c500463b0f5",
+          "lotId": "14659275-6fb9-43cd-a235-fc83034bb3d5",
+          "plateNo": "MC-1001",
+          "entryTime": "2026-12-12T09:30:00+08:00"
+        }
+      ]
+    }
+  }
+}

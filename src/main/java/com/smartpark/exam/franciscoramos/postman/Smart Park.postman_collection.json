@@ -1,0 +1,243 @@
+{
+  "info": {
+    "_postman_id": "6634c33f-c40e-43f0-8515-c3e4b3a14cd6",
+    "name": "Smart Park",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "42769411"
+  },
+  "item": [
+    {
+      "name": "Parking lot",
+      "item": [
+        {
+          "name": "Get All Parking Lot",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8090/api/lots",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8090",
+              "path": [
+                "api",
+                "lots"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Register Parking Lot",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"location\": \"Pasay\",\r\n    \"capacity\":20\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8090/api/lots",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8090",
+              "path": [
+                "api",
+                "lots"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Single Parking Lot",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"location\": \"Pasay\",\r\n    \"capacity\":20\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8090/api/lots/:lotId",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8090",
+              "path": [
+                "api",
+                "lots",
+                ":lotId"
+              ],
+              "variable": [
+                {
+                  "key": "lotId",
+                  "value": "198c2143-2c8a-4444-82a4-28c451ce9cbd"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Retrieve Occupied Lot",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8090/api/lots/:lotId/vehicles",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8090",
+              "path": [
+                "api",
+                "lots",
+                ":lotId",
+                "vehicles"
+              ],
+              "variable": [
+                {
+                  "key": "lotId",
+                  "value": "198c2143-2c8a-4444-82a4-28c451ce9cbd"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Vehicles",
+      "item": [
+        {
+          "name": "Register Vehicle",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"plateNo\":\"ABC-123\",\r\n    \"type\":\"TRUCK\",\r\n    \"ownerName\":\"Francisco Ramos\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8090/api/vehicles",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8090",
+              "path": [
+                "api",
+                "vehicles"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Retrieve Vehicles",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8090/api/vehicles",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8090",
+              "path": [
+                "api",
+                "vehicles"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Parking Occupancy",
+      "item": [
+        {
+          "name": "Check-out",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8090/api/check-out/:plateNo",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8090",
+              "path": [
+                "api",
+                "check-out",
+                ":plateNo"
+              ],
+              "variable": [
+                {
+                  "key": "plateNo",
+                  "value": "ABC-123"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Check-In",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"lotId\":\"198c2143-2c8a-4444-82a4-28c451ce9cbd\",\r\n    \"plateNo\":\"ABC-123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8090/api/check-in",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8090",
+              "path": [
+                "api",
+                "check-in"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

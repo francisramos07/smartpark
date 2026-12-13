@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8090/api/vehicles",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "plateNo": "ABC-1234",
+      "type": "CAR",
+      "ownerName": "Juan Dela Cruz"
+    }
+  },
+  "response": {
+    "status": 409,
+    "body": {
+      "success": false,
+      "message": "Vehicle already registered: ABC-1234"
+    }
+  }
+}

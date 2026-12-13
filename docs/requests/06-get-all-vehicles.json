@@ -1,0 +1,55 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "http://localhost:8090/api/vehicles"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Vehicles retrieved",
+      "data": [
+        {
+          "plateNo": "ABC-1234",
+          "type": "CAR",
+          "ownerName": "Juan Dela Cruz"
+        },
+        {
+          "plateNo": "NBC-5678",
+          "type": "CAR",
+          "ownerName": "Maria Santos"
+        },
+        {
+          "plateNo": "MC-1001",
+          "type": "MOTORCYCLE",
+          "ownerName": "Pedro Reyes"
+        },
+        {
+          "plateNo": "MC-2002",
+          "type": "MOTORCYCLE",
+          "ownerName": "Ana Garcia"
+        },
+        {
+          "plateNo": "TRK-9001",
+          "type": "TRUCK",
+          "ownerName": "Jose Mendoza"
+        },
+        {
+          "plateNo": "XYZ-4321",
+          "type": "CAR",
+          "ownerName": "Liza Bautista"
+        },
+        {
+          "plateNo": "DEF-7788",
+          "type": "CAR",
+          "ownerName": "Mark Villanueva"
+        },
+        {
+          "plateNo": "NEW-0001",
+          "type": "CAR",
+          "ownerName": "Juan Dela Cruz"
+        }
+      ]
+    }
+  }
+}

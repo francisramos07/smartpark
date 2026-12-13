@@ -1,0 +1,26 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8090/api/vehicles",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "plateNo": "NEW-0001",
+      "type": "CAR",
+      "ownerName": "Juan Dela Cruz"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Vehicle Registered!",
+      "data": {
+        "plateNo": "NEW-0001",
+        "type": "CAR",
+        "ownerName": "Juan Dela Cruz"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8090/api/check-out/DEF-7788"
+  },
+  "response": {
+    "status": 409,
+    "body": {
+      "success": false,
+      "message": "Vehicle is not parked: DEF-7788"
+    }
+  }
+}

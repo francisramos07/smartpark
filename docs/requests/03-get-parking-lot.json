@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "http://localhost:8090/api/lots/14659275-6fb9-43cd-a235-fc83034bb3d5"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Parking lot retrieved",
+      "data": {
+        "lotId": "14659275-6fb9-43cd-a235-fc83034bb3d5",
+        "location": "Tuguegarao City Mall, Basement 1",
+        "capacity": 50,
+        "occupied": 2
+      }
+    }
+  }
+}

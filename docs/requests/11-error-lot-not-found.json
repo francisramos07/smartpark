@@ -1,0 +1,13 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "http://localhost:8090/api/lots/does-not-exist"
+  },
+  "response": {
+    "status": 404,
+    "body": {
+      "success": false,
+      "message": "Lot Not Found:does-not-exist"
+    }
+  }
+}

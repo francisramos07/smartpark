@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8090/api/check-in",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "lotId": "5dae85dc-f548-42d8-a038-e08d50798b9e",
+      "plateNo": "ABC-1234"
+    }
+  },
+  "response": {
+    "status": 409,
+    "body": {
+      "success": false,
+      "message": "Vehicle is already parked: ABC-1234"
+    }
+  }
+}

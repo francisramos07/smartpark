@@ -1,0 +1,25 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8090/api/vehicles",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "plateNo": "AB C!",
+      "type": "CAR",
+      "ownerName": "Juan 123"
+    }
+  },
+  "response": {
+    "status": 400,
+    "body": {
+      "success": false,
+      "message": "Validation failed",
+      "data": {
+        "plateNo": "must contain only letters, numbers and dashes",
+        "ownerName": "must contain only letters and spaces"
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8090/api/check-in",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "lotId": "cb73cbc9-6a49-4ef4-a115-337d6b7fecb4",
+      "plateNo": "DEF-7788"
+    }
+  },
+  "response": {
+    "status": 409,
+    "body": {
+      "success": false,
+      "message": "Parking lot cb73cbc9-6a49-4ef4-a115-337d6b7fecb4 is full"
+    }
+  }
+}

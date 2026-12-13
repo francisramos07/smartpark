@@ -1,0 +1,26 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "http://localhost:8090/api/check-in",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "lotId": "5dae85dc-f548-42d8-a038-e08d50798b9e",
+      "plateNo": "XYZ-4321"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Vehicle Checked In!",
+      "data": {
+        "occupancyId": "448fb02b-0465-466c-934d-e5e33529724f",
+        "lotId": "5dae85dc-f548-42d8-a038-e08d50798b9e",
+        "plateNo": "XYZ-4321",
+        "entryTime": "2026-12-13T12:08:25.5742481+08:00"
+      }
+    }
+  }
+}

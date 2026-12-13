@@ -1,0 +1,45 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "http://localhost:8090/api/lots"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "success": true,
+      "message": "Parking lots retrieved",
+      "data": [
+        {
+          "lotId": "14659275-6fb9-43cd-a235-fc83034bb3d5",
+          "location": "Tuguegarao City Mall, Basement 1",
+          "capacity": 50,
+          "occupied": 2
+        },
+        {
+          "lotId": "d31eee29-869c-461e-99f7-8b613ae3ed7a",
+          "location": "Cagayan Provincial Capitol, Open Lot",
+          "capacity": 30,
+          "occupied": 1
+        },
+        {
+          "lotId": "5dae85dc-f548-42d8-a038-e08d50798b9e",
+          "location": "Alibago Public Market",
+          "capacity": 5,
+          "occupied": 0
+        },
+        {
+          "lotId": "cb73cbc9-6a49-4ef4-a115-337d6b7fecb4",
+          "location": "Ilagan City Hall Parking",
+          "capacity": 2,
+          "occupied": 2
+        },
+        {
+          "lotId": "5e17b611-4b61-47a8-a83c-654e27c69bc0",
+          "location": "Tuguegarao Airport, Lot 2",
+          "capacity": 20,
+          "occupied": 0
+        }
+      ]
+    }
+  }
+}
